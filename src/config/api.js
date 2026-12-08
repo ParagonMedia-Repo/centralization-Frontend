@@ -108,6 +108,12 @@ export const API_ENDPOINTS = {
   ROKU_AD_SPEND: {
     CACHED: `${API_CONFIG.BASE_URL}/roku-ad-spend/cached`,
   },
+  REDTRACK: {
+    TRAFFIC_CHANNELS: `${API_CONFIG.BASE_URL}/redtrack/traffic-channels`,
+    TRAFFIC_CHANNELS_GROUPED: `${API_CONFIG.BASE_URL}/redtrack/traffic-channels?grouped=true`,
+    verifyGoogle: (id) =>
+      `${API_CONFIG.BASE_URL}/redtrack/traffic-channels/${encodeURIComponent(id)}/verify-google`,
+  },
 };
 
 // HTTP Headers

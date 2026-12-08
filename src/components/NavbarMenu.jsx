@@ -10,6 +10,9 @@ function NavbarMenu() {
   const canAccessAccounting = ["tech", "ceo", "admin"].includes(role);
   const canAccessStatePerformance = ["mediabuyer", "tech", "ceo"].includes(role);
   const canAccessTvAdSpend = ["tech", "ceo", "admin"].includes(role);
+  const canAccessRedTrack = ["tech", "ceo", "admin", "mediabuyer"].includes(
+    role,
+  );
 
   // // Call debug function to see full state
   // debug();
@@ -81,6 +84,13 @@ function NavbarMenu() {
               <Link to="/tv-adspend">
                 <button type="button" className={navButtonClass}>
                   TV AdSpend
+                </button>
+              </Link>
+            )}
+            {canAccessRedTrack && (
+              <Link to="/redtrack">
+                <button type="button" className={navButtonClass}>
+                  RedTrack
                 </button>
               </Link>
             )}

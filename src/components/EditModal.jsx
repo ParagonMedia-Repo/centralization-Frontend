@@ -39,11 +39,16 @@ const EditModal = ({
       { value: "cg-groc-short", label: "Chatbot Grocery Short" },
       { value: "cg-ss-short", label: "Chatbot Social Security Short" },
       { value: "cg-groc-dynamic", label: "Chatbot Grocery Dynamic" },
-      { value: "cg-groc-quiz-multi", label: "Chatbot Quiz Multi" },
+      { value: "cg-groc-quiz-multi", label: "Grocery Quiz Multi-Step" },
+      {
+        value: "cg-groc-quiz-multi-dq",
+        label: "Grocery Quiz Multi-Step (Spanish DQ)",
+      },
       { value: "cg-groc-3000", label: "Chatbot Grocery (3300)" },
       { value: "cg-groc-short-3000", label: "Chatbot Grocery Short (3300)" },
       { value: "cg-ss-174", label: "Chatbot Social Security (174)" },
       { value: "cg-ss-short-174", label: "Chatbot Social Security Short (174)" },
+      { value: "cg-ss-quiz-multi", label: "Social Security Multi-Step" },
     ],
     "Debt PPC": [
       { value: "gg-debt-v1", label: "Quiz Debt" },
@@ -68,6 +73,10 @@ const EditModal = ({
       { value: "cg-fe-25k-fb", label: "Final Expense ($25k) - FB" },
       { value: "cg-fe-quiz-multi", label: "Final Expense 25k Multi-Step" },
       { value: "cg-fe-quiz-new", label: "Final Expense 25k New" },
+      {
+        value: "cg-fe-quiz-new-multi",
+        label: "Final Expense 25k New Multi-step",
+      },
     ],
     Medicaid: [{ value: "medicaid", label: "Medicaid" }],
     ACA: [{ value: "aca-58", label: "ACA 58" }],
@@ -81,6 +90,22 @@ const EditModal = ({
       { value: "ccw", label: "CCW" },
       { value: "gg-ccw-v2", label: "CCW v2" },
       { value: "gg-ccw-plain", label: "CCW Plain" },
+      {
+        value: "ccw-compliance-lurpy",
+        label: "CCW Compliance Google Template - Lerpy Turkey",
+      },
+      {
+        value: "ccw-compliance-inception",
+        label: "CCW Compliance Google Template - Inception Point Media",
+      },
+      {
+        value: "ccw-compliance-peakreachdigital",
+        label: "CCW Compliance Google Template - Peak Reach Digital",
+      },
+      {
+        value: "ccw-compliance-echopoint",
+        label: "CCW Compliance Google Template - Echopoint Group",
+      },
     ],
   };
 
@@ -106,10 +131,12 @@ const EditModal = ({
       templateValue === "cg-ss-short" ||
       templateValue === "cg-groc-dynamic" ||
       templateValue === "cg-groc-quiz-multi" ||
+      templateValue === "cg-groc-quiz-multi-dq" ||
       templateValue === "cg-groc-3000" ||
       templateValue === "cg-groc-short-3000" ||
       templateValue === "cg-ss-174" ||
       templateValue === "cg-ss-short-174" ||
+      templateValue === "cg-ss-quiz-multi" ||
       templateValue.startsWith("cg-")
     ) {
       return "Medicare PPC";
@@ -153,7 +180,8 @@ const EditModal = ({
       templateValue === "cg-fe-25k" ||
       templateValue === "cg-fe-25k-fb" ||
       templateValue === "cg-fe-quiz-multi" ||
-      templateValue === "cg-fe-quiz-new"
+      templateValue === "cg-fe-quiz-new" ||
+      templateValue === "cg-fe-quiz-new-multi"
     ) {
       return "Final Expense";
     }
@@ -177,7 +205,12 @@ const EditModal = ({
     if (
       templateValue === "ccw" ||
       templateValue === "gg-ccw-v2" ||
-      templateValue === "gg-ccw-plain"
+      templateValue === "gg-ccw-plain" ||
+      templateValue === "ccw-compliance-lurpy" ||
+      templateValue === "ccw-compliance-inception" ||
+      templateValue === "ccw-compliance-peakreachdigital" ||
+      templateValue === "ccw-compliance-echopoint" ||
+      templateValue.startsWith("ccw-compliance")
     ) {
       return "Concealed Carry";
     }

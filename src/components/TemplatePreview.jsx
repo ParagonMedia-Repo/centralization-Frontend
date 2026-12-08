@@ -42,8 +42,13 @@ const TemplatePreview = ({ selectedTemplate, organization }) => {
     },
     {
       id: "cg-groc-quiz-multi",
-      name: "Chatbot Quiz Multi (CallGrid)",
+      name: "Grocery Quiz Multi-Step",
       previewUrl: "https://approved-template.com/multi",
+    },
+    {
+      id: "cg-groc-quiz-multi-dq",
+      name: "Grocery Quiz Multi-Step (Spanish DQ)",
+      previewUrl: "https://approved-template.com/multidq",
     },
     {
       id: "cg-groc-3000",
@@ -64,6 +69,11 @@ const TemplatePreview = ({ selectedTemplate, organization }) => {
       id: "cg-ss-short-174",
       name: "Chatbot Social Security Short (174) (CallGrid)",
       previewUrl: "https://approved-template.com/ss-short-174/",
+    },
+    {
+      id: "cg-ss-quiz-multi",
+      name: "Social Security Multi-Step",
+      previewUrl: "https://approved-template.com/ssmulti",
     },
     {
       id: "cb-groc-nolgo",
@@ -255,6 +265,11 @@ const TemplatePreview = ({ selectedTemplate, organization }) => {
       previewUrl: "https://approved-template.com/fqnew",
     },
     {
+      id: "cg-fe-quiz-new-multi",
+      name: "Final Expense 25k New Multi-step",
+      previewUrl: "https://approved-template.com/25knewmulti",
+    },
+    {
       id: "cg-gg-temp",
       name: "Google Warm-Up",
       previewUrl: "https://approved-template.com/ggtemp",
@@ -307,6 +322,26 @@ const TemplatePreview = ({ selectedTemplate, organization }) => {
       id: "gg-ccw-plain",
       name: "CCW Plain",
       previewUrl: "https://approved-template.com/ccw-plain/",
+    },
+    {
+      id: "ccw-compliance-lurpy",
+      name: "CCW Compliance Google Template - Lerpy Turkey",
+      previewUrl: "https://approved-template.com/lurpy",
+    },
+    {
+      id: "ccw-compliance-inception",
+      name: "CCW Compliance Google Template - Inception Point Media",
+      previewUrl: "https://approved-template.com/inception",
+    },
+    {
+      id: "ccw-compliance-peakreachdigital",
+      name: "CCW Compliance Google Template - Peak Reach Digital",
+      previewUrl: "https://approved-template.com/prd",
+    },
+    {
+      id: "ccw-compliance-echopoint",
+      name: "CCW Compliance Google Template - Echopoint Group",
+      previewUrl: "https://approved-template.com/ep",
     },
   ];
 

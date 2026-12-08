@@ -116,17 +116,26 @@ const CALLGRID_TEMPLATES_BY_VERTICAL = {
     { value: "cg-groc-short", label: "Chatbot Grocery Short" },
     { value: "cg-ss-short", label: "Chatbot Social Security Short" },
     { value: "cg-groc-dynamic", label: "Chatbot Grocery Dynamic" },
-    { value: "cg-groc-quiz-multi", label: "Chatbot Quiz Multi" },
+    { value: "cg-groc-quiz-multi", label: "Grocery Quiz Multi-Step" },
+    {
+      value: "cg-groc-quiz-multi-dq",
+      label: "Grocery Quiz Multi-Step (Spanish DQ)",
+    },
     { value: "cg-groc-3000", label: "Chatbot Grocery (3300)" },
     { value: "cg-groc-short-3000", label: "Chatbot Grocery Short (3300)" },
     { value: "cg-ss-174", label: "Chatbot Social Security (174)" },
     { value: "cg-ss-short-174", label: "Chatbot Social Security Short (174)" },
+    { value: "cg-ss-quiz-multi", label: "Social Security Multi-Step" },
   ],
   [FINAL_EXPENSE_VERTICAL]: [
     { value: "cg-fe-25k", label: "Final Expense ($25k)" },
     { value: "cg-fe-25k-fb", label: "Final Expense ($25k) - FB" },
     { value: "cg-fe-quiz-multi", label: "Final Expense 25k Multi-Step" },
     { value: "cg-fe-quiz-new", label: "Final Expense 25k New" },
+    {
+      value: "cg-fe-quiz-new-multi",
+      label: "Final Expense 25k New Multi-step",
+    },
   ],
   [DEBT_FORM_VERTICAL]: [
     { value: "debt-form", label: "Debt Form" },
@@ -144,6 +153,22 @@ const CALLGRID_TEMPLATES_BY_VERTICAL = {
     { value: "ccw", label: "CCW" },
     { value: "gg-ccw-v2", label: "CCW v2" },
     { value: "gg-ccw-plain", label: "CCW Plain" },
+    {
+      value: "ccw-compliance-lurpy",
+      label: "CCW Compliance Google Template - Lerpy Turkey",
+    },
+    {
+      value: "ccw-compliance-inception",
+      label: "CCW Compliance Google Template - Inception Point Media",
+    },
+    {
+      value: "ccw-compliance-peakreachdigital",
+      label: "CCW Compliance Google Template - Peak Reach Digital",
+    },
+    {
+      value: "ccw-compliance-echopoint",
+      label: "CCW Compliance Google Template - Echopoint Group",
+    },
   ],
   [GOOGLE_WARM_UP_VERTICAL]: [
     { value: "cg-gg-temp", label: "Google Warm-Up" },

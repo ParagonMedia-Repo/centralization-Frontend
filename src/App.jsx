@@ -10,6 +10,7 @@ import Accounting from "./pages/Accounting.jsx";
 import CallGridAccounting from "./pages/CallGridAccounting.jsx";
 import StatePerformance from "./pages/StatePerformance.jsx";
 import TvAdSpend from "./pages/TvAdSpend.jsx";
+import RedTrack from "./pages/RedTrack.jsx";
 import ProtectedRoute from "./components/ProtectedRoute.jsx";
 import RoleProtectedRoute from "./components/RoleProtectedRoute.jsx";
 import TestRun from "./testing/TestRun.jsx";
@@ -87,6 +88,16 @@ function App() {
           element={
             <RoleProtectedRoute allowedRoles={["tech", "ceo", "admin"]}>
               <TvAdSpend />
+            </RoleProtectedRoute>
+          }
+        />
+        <Route
+          path="/redtrack"
+          element={
+            <RoleProtectedRoute
+              allowedRoles={["tech", "ceo", "admin", "mediabuyer"]}
+            >
+              <RedTrack />
             </RoleProtectedRoute>
           }
         />
