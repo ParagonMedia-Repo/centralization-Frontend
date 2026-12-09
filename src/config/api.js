@@ -111,6 +111,7 @@ export const API_ENDPOINTS = {
   REDTRACK: {
     TRAFFIC_CHANNELS: `${API_CONFIG.BASE_URL}/redtrack/traffic-channels`,
     TRAFFIC_CHANNELS_GROUPED: `${API_CONFIG.BASE_URL}/redtrack/traffic-channels?grouped=true`,
+    OFFERS: `${API_CONFIG.BASE_URL}/redtrack/offers`,
     verifyGoogle: (id) =>
       `${API_CONFIG.BASE_URL}/redtrack/traffic-channels/${encodeURIComponent(id)}/verify-google`,
   },
