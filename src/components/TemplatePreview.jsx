@@ -270,6 +270,11 @@ const TemplatePreview = ({ selectedTemplate, organization }) => {
       previewUrl: "https://approved-template.com/25knewmulti",
     },
     {
+      id: "fe-compliance-echopoint",
+      name: "FE Compliance Template - Echopoint Group",
+      previewUrl: "https://approved-template.com/feep",
+    },
+    {
       id: "cg-gg-temp",
       name: "Google Warm-Up",
       previewUrl: "https://approved-template.com/ggtemp",

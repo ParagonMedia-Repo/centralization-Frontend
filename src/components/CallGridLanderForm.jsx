@@ -136,6 +136,10 @@ const CALLGRID_TEMPLATES_BY_VERTICAL = {
       value: "cg-fe-quiz-new-multi",
       label: "Final Expense 25k New Multi-step",
     },
+    {
+      value: "fe-compliance-echopoint",
+      label: "FE Compliance Template - Echopoint Group",
+    },
   ],
   [DEBT_FORM_VERTICAL]: [
     { value: "debt-form", label: "Debt Form" },
