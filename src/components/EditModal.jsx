@@ -249,7 +249,10 @@ const EditModal = ({
       return true;
     }
     const template = currentTemplate || routeData?.template || "";
-    return String(template).startsWith("cg-");
+    return (
+      String(template).startsWith("cg-") ||
+      String(template).startsWith("fe-compliance")
+    );
   };
 
   // Prefer domain.vertical; CallGrid Medicare/FE routes only get cg-* templates
@@ -297,10 +300,14 @@ const EditModal = ({
         k === "Final Expense" ||
         k === "Final Expense CallGrid",
     );
+    const isCallgridFeTemplate = (value) => {
+      const v = String(value);
+      return v.startsWith("cg-") || v.startsWith("fe-compliance");
+    };
     if (isMedOrFeList) {
       list = useCallgridTemplates
-        ? list.filter((t) => String(t.value).startsWith("cg-"))
-        : list.filter((t) => !String(t.value).startsWith("cg-"));
+        ? list.filter((t) => isCallgridFeTemplate(t.value))
+        : list.filter((t) => !isCallgridFeTemplate(t.value));
     }
 
     // Keep current template visible even if missing from the filtered set
