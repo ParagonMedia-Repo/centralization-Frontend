@@ -83,7 +83,13 @@ const EditModal = ({
       },
     ],
     Medicaid: [{ value: "medicaid", label: "Medicaid" }],
-    ACA: [{ value: "aca-58", label: "ACA 58" }],
+    ACA: [
+      { value: "aca-58", label: "ACA 58" },
+      {
+        value: "aca-compliance-echopoint",
+        label: "ACA compliance template - Echopoint",
+      },
+    ],
     VSL: [
       { value: "vsl-1", label: "vsl" },
       { value: "femiCore", label: "femiCore" },

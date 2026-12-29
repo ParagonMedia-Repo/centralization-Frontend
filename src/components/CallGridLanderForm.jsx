@@ -19,10 +19,12 @@ const DEBT_FORM_VERTICAL = "Debt Form";
 const VSL_VERTICAL = "VSL";
 const CONCEALED_CARRY_VERTICAL = "Concealed Carry";
 const GOOGLE_WARM_UP_VERTICAL = "Google Warm-Up";
+const ACA_VERTICAL = "ACA";
 
 const CALLGRID_TRACKED_VERTICALS = new Set([
   MEDICARE_VERTICAL,
   FINAL_EXPENSE_VERTICAL,
+  ACA_VERTICAL,
 ]);
 
 const EliteDetails = {
@@ -56,6 +58,7 @@ function eliteTemplateValue(template) {
 const CALLGRID_VERTICALS = [
   { value: MEDICARE_VERTICAL, label: "Medicare" },
   { value: FINAL_EXPENSE_VERTICAL, label: "Final Expense" },
+  { value: ACA_VERTICAL, label: "ACA" },
   { value: DEBT_FORM_VERTICAL, label: "Debt Form" },
   { value: VSL_VERTICAL, label: "VSL" },
   { value: CONCEALED_CARRY_VERTICAL, label: "Concealed Carry" },
@@ -141,6 +144,12 @@ const CALLGRID_TEMPLATES_BY_VERTICAL = {
       label: "FE Compliance Template - Echopoint Group",
     },
   ],
+  [ACA_VERTICAL]: [
+    {
+      value: "aca-compliance-echopoint",
+      label: "ACA compliance template - Echopoint",
+    },
+  ],
   [DEBT_FORM_VERTICAL]: [
     { value: "debt-form", label: "Debt Form" },
     { value: "debt-form-25", label: "Debt Form (25)" },
@@ -203,6 +212,11 @@ function filterCampaignsForVertical(campaigns, vertical) {
         name === "paragon - final expense"
       );
     });
+  }
+  if (vertical === ACA_VERTICAL) {
+    return list.filter((c) =>
+      /\baca\b/i.test(String(c.name || "")),
+    );
   }
   return [];
 }
@@ -1402,7 +1416,7 @@ function CallGridLanderForm({ selectedTemplate, setSelectedTemplate }) {
       <div className="mb-6">
         <h1 className="text-3xl font-bold text-gray-900">Lander Creation</h1>
         <p className="mt-1 text-sm text-gray-500">
-          CallGrid-tracked verticals (Medicare / Final Expense) pull live
+          CallGrid-tracked verticals (Medicare / Final Expense / ACA) pull live
           CallGrid campaigns. Debt Form, VSL, and Concealed Carry use the same
           local campaigns, templates, and media buyers as Lander Tech (RTK
           only).

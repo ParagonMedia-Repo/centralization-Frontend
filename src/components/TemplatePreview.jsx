@@ -291,6 +291,11 @@ const TemplatePreview = ({ selectedTemplate, organization }) => {
       name: "ACA 58",
       previewUrl: "https://approved-template.com/aca58/",
     },
+    {
+      id: "aca-compliance-echopoint",
+      name: "ACA compliance template - Echopoint",
+      previewUrl: "https://approved-template.com/acacomp/",
+    },
     // Paragon Media - VSL
     {
       id: "vsl-1",
